@@ -32,7 +32,7 @@ Open for project-based work and monthly retainers around AI automation, workflow
 
 - 📧 nick.mostotskyi@gmail.com
 - 💼 [LinkedIn](https://linkedin.com/in/mykyta-mostotskyi-527561411)
-- 🌍 Bucharest, Romania
+- 🌍 Timisoara, Romania
 
 ---
 
