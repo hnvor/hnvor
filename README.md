@@ -1,39 +1,32 @@
-# Hi, I'm Nick 👋
+# Hi, I'm Nick
 
-I build automation systems — AI-powered workflows for businesses and trading infrastructure for crypto markets.
+I build AI agents and the systems that keep them reliable: recovery after crashes, human approval, spending limits, honest measurements. Based in Timișoara, Romania.
 
-### 🛠️ What I work on
+### Selected work
 
-- 🤖 AI automation for B2B SaaS (n8n, Claude API, Playwright)
-- 📊 Web scraping and lead enrichment pipelines
-- 💹 Crypto trading bots and on-chain infrastructure (active since 2021)
-- 🔐 KYC and document verification systems
-- 🧠 RAG-based assistants with persistent memory
+**[outlive](https://github.com/hnvor/outlive)**: agent runs that survive the death of their process. TypeScript and plain Postgres, with leases, fencing and a step journal. The tests kill a worker at each of the 25 points where it can die and check that the customer still gets one refund and one email.
 
-### 💻 Tech stack
+**[team-or-one](https://github.com/hnvor/team-or-one)**: when does a team of AI agents beat one agent? A small benchmark with 70 recorded runs that anyone can score again without a model. In these tests the answer was "almost never". [Interactive results](https://unhand-studio.vercel.app/team-or-one/)
 
-Languages: Python, JavaScript/TypeScript, Node.js, Java
+**[agent-house](https://github.com/hnvor/agent-house)**: a 3D house in the browser where every resident is a real Claude Code session. You see who is working, who is stuck and who needs your permission. Three.js and MCP, no build step.
 
-Automation: n8n, Make.com, Playwright, Apify
+**[claude-gui](https://github.com/hnvor/claude-gui)**: a local control room for teams of Claude Code agents, where an agent can hire its own team and return one report.
 
-AI/LLM: Claude API, OpenAI API, RAG, MCP servers
+**[telegram-ai-companion](https://github.com/hnvor/telegram-ai-companion)**: a personal assistant with long-term memory on Postgres and pgvector. It decides whether now is a good moment before it writes first.
 
-Backend: FastAPI, PostgreSQL, Supabase, Docker
+**[notification-hub](https://github.com/hnvor/notification-hub)**: one endpoint for email, SMS, WhatsApp, Telegram, Discord and Slack, with delivery status, fallback and opt-out. FastAPI and Docker.
 
-Frontend: React, Next.js, Tailwind, Vite
+### What I work with
 
-Web3: ethers.js, web3.py, smart contract integration
+- **Languages:** TypeScript, JavaScript, Python
+- **AI:** Claude API, MCP, tool use, RAG, evaluation
+- **Backend:** Node.js, FastAPI, Postgres, Redis, Docker
+- **Frontend:** React, Tailwind, Three.js
+- **Automation:** Playwright, n8n
+- **Web3:** ethers.js, web3.py, on-chain infrastructure since 2021
 
-### 🚀 Currently
+I build with coding agents every day. Most of my client work is private.
 
-Open for project-based work and monthly retainers around AI automation, workflow design, and custom integrations.
+### Contact
 
-### 📫 Contact
-
-- 📧 nick.mostotskyi@gmail.com
-- 💼 [LinkedIn](https://linkedin.com/in/mykyta-mostotskyi-527561411)
-- 🌍 Timisoara, Romania
-
----
-
-⚡ Always shipping something. Most of my client work is private, but I publish selected automation tools and templates here.
+Open to full-time roles and project work: [nick.mostotskyi@gmail.com](mailto:nick.mostotskyi@gmail.com) · [LinkedIn](https://linkedin.com/in/mykyta-mostotskyi-527561411)
