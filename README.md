@@ -1,31 +1,25 @@
 # Hi, I'm Nick
 
-I build AI agents and the systems that keep them reliable: recovery after crashes, human approval, spending limits, honest measurements. Based in Timișoara, Romania.
+I connect systems and automate the work between them, so people stop copying data by hand and nothing gets lost on the way. Based in Timișoara, Romania.
 
-### Selected work
+### What I do
 
-**[outlive](https://github.com/hnvor/outlive)**: agent runs that survive the death of their process. TypeScript and plain Postgres, with leases, fencing and a step journal. The tests kill a worker at each of the 25 points where it can die and check that the customer still gets one refund and one email.
+- **Integrations:** APIs, webhooks and message channels that have to agree with each other, including when one of them fails
+- **Business process automation:** lead intake, follow-ups, document and spreadsheet matching, internal tools
+- **Data:** collection pipelines, price and market monitoring, dashboards
+- **AI where it earns its place:** assistants and agents with approvals, spending limits and tests
 
-**[team-or-one](https://github.com/hnvor/team-or-one)**: when does a team of AI agents beat one agent? A small benchmark with 70 recorded runs that anyone can score again without a model. In these tests the answer was "almost never". [Interactive results](https://unhand-studio.vercel.app/team-or-one/)
+### Tools
 
-**[agent-house](https://github.com/hnvor/agent-house)**: a 3D house in the browser where every resident is a real Claude Code session. You see who is working, who is stuck and who needs your permission. Three.js and MCP, no build step.
+TypeScript, Python, Node.js, FastAPI, Postgres, Redis, Docker, React, Playwright, n8n, Claude API
 
-**[claude-gui](https://github.com/hnvor/claude-gui)**: a local control room for teams of Claude Code agents, where an agent can hire its own team and return one report.
+### Some of my code
 
-**[telegram-ai-companion](https://github.com/hnvor/telegram-ai-companion)**: a personal assistant with long-term memory on Postgres and pgvector. It decides whether now is a good moment before it writes first.
+- [outlive](https://github.com/hnvor/outlive): long-running tasks that survive crashes without repeating a payment or an email
+- [notification-hub](https://github.com/hnvor/notification-hub): one endpoint for six message channels, with fallback and delivery status
+- [team-or-one](https://github.com/hnvor/team-or-one): a benchmark of when several AI agents are worth the money
 
-**[notification-hub](https://github.com/hnvor/notification-hub)**: one endpoint for email, SMS, WhatsApp, Telegram, Discord and Slack, with delivery status, fallback and opt-out. FastAPI and Docker.
-
-### What I work with
-
-- **Languages:** TypeScript, JavaScript, Python
-- **AI:** Claude API, MCP, tool use, RAG, evaluation
-- **Backend:** Node.js, FastAPI, Postgres, Redis, Docker
-- **Frontend:** React, Tailwind, Three.js
-- **Automation:** Playwright, n8n
-- **Web3:** ethers.js, web3.py, on-chain infrastructure since 2021
-
-I build with coding agents every day. Most of my client work is private.
+Most of my client work is private.
 
 ### Contact
 
