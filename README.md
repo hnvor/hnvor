@@ -29,4 +29,4 @@ I build with coding agents every day. Most of my client work is private.
 
 ### Contact
 
-Open to full-time roles and project work: [nick.mostotskyi@gmail.com](mailto:nick.mostotskyi@gmail.com) · [LinkedIn](https://linkedin.com/in/mykyta-mostotskyi-527561411)
+Open to full-time roles and project work: [nick.mostotskyi@gmail.com](mailto:nick.mostotskyi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mykyta-mostotskyi/)
