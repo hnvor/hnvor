@@ -9,17 +9,11 @@ I connect systems and automate the work between them, so people stop copying dat
 - **Data:** collection pipelines, price and market monitoring, dashboards
 - **AI where it earns its place:** assistants and agents with approvals, spending limits and tests
 
+Most of my client work is private.
+
 ### Tools
 
 TypeScript, Python, Node.js, FastAPI, Postgres, Redis, Docker, React, Playwright, n8n, Claude API
-
-### Some of my code
-
-- [outlive](https://github.com/hnvor/outlive): long-running tasks that survive crashes without repeating a payment or an email
-- [notification-hub](https://github.com/hnvor/notification-hub): one endpoint for six message channels, with fallback and delivery status
-- [team-or-one](https://github.com/hnvor/team-or-one): a benchmark of when several AI agents are worth the money
-
-Most of my client work is private.
 
 ### Contact
 
